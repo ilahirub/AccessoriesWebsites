@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CAR N GLAZE | Premium Car Accessories</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+
+    <style>
+      :root {
+        --primary: #e31837;
+        --dark: #111;
+        --light: #f5f5f5;
+        --white: #fff;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        background: var(--light);
+        color: var(--dark);
+      }
+
+      /* NAVBAR */
+      nav {
+        background: var(--white);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 5%;
+        position: sticky;
+        top: 0;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+      }
+
+      .logo {
+        font-size: 24px;
+        font-weight: 700;
+        color: var(--primary);
+      }
+
+      .nav-links {
+        list-style: none;
+        display: flex;
+      }
+
+      .nav-links li {
+        margin-left: 25px;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: var(--dark);
+        font-weight: 600;
+      }
+
+      .nav-links a:hover {
+        color: var(--primary);
+      }
+
+      /* HERO */
+      .hero {
+        height: 85vh;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+          url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1920");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+        padding: 20px;
+      }
+
+      .hero h1 {
+        font-size: 48px;
+        margin-bottom: 10px;
+      }
+
+      .hero p {
+        font-size: 20px;
+        margin-bottom: 20px;
+      }
+
+      .btn {
+        padding: 12px 30px;
+        background: var(--primary);
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-weight: 600;
+        cursor: pointer;
+        text-decoration: none;
+      }
+
+      .btn:hover {
+        background: #b3132b;
+      }
+
+      /* PRODUCTS */
+      .section-title {
+        text-align: center;
+        font-size: 32px;
+        margin: 40px 0;
+      }
+
+      .product-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 25px;
+        padding: 0 5% 50px;
+      }
+
+      .product-card {
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        overflow: hidden;
+        transition: 0.3s;
+        text-align: center;
+      }
+
+      .product-card:hover {
+        transform: translateY(-10px);
+      }
+
+      .product-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .product-info {
+        padding: 15px;
+      }
+
+      .product-info h3 {
+        margin-bottom: 10px;
+      }
+
+      .price {
+        color: var(--primary);
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+
+      /* FOOTER */
+      footer {
+        background: #111;
+        color: white;
+        padding: 40px 5%;
+        text-align: center;
+      }
+
+      /* WHATSAPP BUTTON */
+      .whatsapp-btn {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #25d366;
+        color: white;
+        font-size: 28px;
+        padding: 15px;
+        border-radius: 50%;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        z-index: 1000;
+      }
+
+      .whatsapp-btn:hover {
+        background: #1ebc59;
+      }
+
+      /* MOBILE */
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 32px;
+        }
+        .hero p {
+          font-size: 16px;
+        }
+        .nav-links {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <div class="logo">CAR N GLAZE</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <h1>Premium Car Accessories</h1>
+      <p>Android Screens | Seat Covers | Ambient Lights | Reverse Camera</p>
+      <a href="#products" class="btn">View Products</a>
+    </section>
+
+    <!-- PRODUCTS -->
+    <h2 class="section-title" id="products">Our Products</h2>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <img
+          src="https://images.unsplash.com/photo-1552650278-b0a44620d320?q=80&w=400"
+        />
+        <div class="product-info">
+          <h3>Android Stereo</h3>
+          <div class="price">₹12,499</div>
+          <button class="btn">Get Quote</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img
+          src="https://images.unsplash.com/photo-1611016186353-9af58c69a533?q=80&w=400"
+        />
+        <div class="product-info">
+          <h3>Leather Seat Covers</h3>
+          <div class="price">₹8,500</div>
+          <button class="btn">Get Quote</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img
+          src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=400"
+        />
+        <div class="product-info">
+          <h3>Ambient Lights</h3>
+          <div class="price">₹4,999</div>
+          <button class="btn">Get Quote</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img
+          src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?q=80&w=400"
+        />
+        <div class="product-info">
+          <h3>Reverse Camera</h3>
+          <div class="price">₹2,999</div>
+          <button class="btn">Get Quote</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img
+          src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?q=80&w=400"
+        />
+        <div class="product-info">
+          <h3>Car Speakers</h3>
+          <div class="price">₹3,500</div>
+          <button class="btn">Get Quote</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img
+          src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?q=80&w=400"
+        />
+        <div class="product-info">
+          <h3>Car Floor Mats</h3>
+          <div class="price">₹2,200</div>
+          <button class="btn">Get Quote</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <h3>CAR N GLAZE</h3>
+      <p>#59, H.Siddaiah Road, JC Road, Bengaluru</p>
+      <p>WhatsApp: 8431476113</p>
+      <p>© 2026 All Rights Reserved</p>
+    </footer>
+
+    <!-- WHATSAPP FLOAT BUTTON -->
+    <a href="https://wa.me/918431476113" class="whatsapp-btn" target="_blank">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </body>
+</html>

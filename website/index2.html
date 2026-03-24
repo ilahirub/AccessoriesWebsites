@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CAR N GLAZE | Wholesale Dealers</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Oswald:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+
+    <style>
+      :root {
+        --primary: #1274c0; /* Nandi Blue */
+        --accent: #ff6c00; /* Wholesale Orange */
+        --dark: #1a1a1a;
+        --light: #f8f9fa;
+        --white: #ffffff;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Inter", sans-serif;
+      }
+      body {
+        background-color: var(--light);
+        color: var(--dark);
+      }
+
+      /* --- Navigation --- */
+      nav {
+        background: var(--white);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 5%;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+      .logo {
+        font-family: "Oswald", sans-serif;
+        font-size: 1.4rem;
+        color: var(--primary);
+        text-transform: uppercase;
+        line-height: 1.1;
+      }
+
+      /* --- Hero Section --- */
+      .hero {
+        background:
+          linear-gradient(45deg, rgba(18, 116, 192, 0.9), rgba(0, 0, 0, 0.7)),
+          url("https://site.dgtechsoln.com/wp-content/uploads/2024/03/NANDI-CAR-ACCESSORIES-1.jpeg")
+            center/cover;
+        height: 60vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+        padding: 20px;
+      }
+      .hero h1 {
+        font-family: "Oswald", sans-serif;
+        font-size: 3rem;
+        text-transform: uppercase;
+      }
+
+      /* --- Wholesale Brands Row --- */
+      .brands-bar {
+        background: var(--dark);
+        color: white;
+        padding: 15px 0;
+        overflow: hidden;
+        white-space: nowrap;
+      }
+      .brands-bar span {
+        display: inline-block;
+        padding: 0 30px;
+        font-weight: bold;
+        color: var(--accent);
+      }
+
+      /* --- Product Gallery Grid --- */
+      .container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 50px 20px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+      }
+
+      .card {
+        background: white;
+        border-radius: 8px;
+        overflow: hidden;
+        transition: 0.3s;
+        border: 1px solid #eee;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+      }
+      .card img {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+      }
+      .card-body {
+        padding: 20px;
+        text-align: center;
+      }
+      .card-title {
+        font-weight: 600;
+        font-size: 1.1rem;
+        margin-bottom: 10px;
+        height: 50px;
+      }
+
+      /* --- Footer/Contact --- */
+      footer {
+        background: var(--dark);
+        color: white;
+        padding: 60px 5% 20px;
+      }
+      .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        border-bottom: 1px solid #333;
+        padding-bottom: 40px;
+      }
+      .contact-link {
+        color: var(--accent);
+        text-decoration: none;
+        display: block;
+        margin: 10px 0;
+        font-size: 1.2rem;
+        font-weight: bold;
+      }
+      .social-row a {
+        color: white;
+        font-size: 1.5rem;
+        margin-right: 20px;
+        transition: 0.3s;
+      }
+      .social-row a:hover {
+        color: var(--primary);
+      }
+
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="logo">
+        CAR N GLAZE <br /><small style="font-size: 0.7rem; color: #666"
+          >WHOLESALE DIVISION</small
+        >
+      </div>
+      <div class="social-row" style="display: flex">
+        <a href="tel:+919886153001" style="color: var(--primary)"
+          ><i class="fas fa-phone"></i
+        ></a>
+        <a href="https://wa.me/+919886153001" style="color: #25d366"
+          ><i class="fab fa-whatsapp"></i
+        ></a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <h1>Wholesale Car Electronics</h1>
+      <p>Premium Audio, LED Lighting & Android Systems</p>
+      <br />
+      <a
+        href="#gallery"
+        class="btn"
+        style="
+          background: var(--accent);
+          color: white;
+          padding: 12px 25px;
+          text-decoration: none;
+          border-radius: 4px;
+          font-weight: bold;
+        "
+        >VIEW CATALOG</a
+      >
+    </header>
+
+    <div class="brands-bar">
+      <span>SONY</span> <span>PIONEER</span> <span>JBL</span>
+      <span>INFINITY</span> <span>NAKAMICHI</span> <span>BLAUPUNKT</span>
+      <span>MOCO</span>
+    </div>
+
+    <section class="container" id="gallery">
+      <h2
+        style="
+          text-align: center;
+          margin-bottom: 40px;
+          font-family: &quot;Oswald&quot;;
+        "
+      >
+        FEATURED INVENTORY
+      </h2>
+      <div class="grid">
+        <div class="card">
+          <img
+            src="https://site.dgtechsoln.com/wp-content/uploads/2024/03/NANDI-CAR-ACCESSORIES-1.jpeg"
+            alt="Accessory 1"
+          />
+          <div class="card-body">
+            <div class="card-title">Premium Android Display Systems</div>
+            <button
+              class="btn"
+              style="
+                width: 100%;
+                border: 1px solid var(--primary);
+                color: var(--primary);
+                background: none;
+                padding: 8px;
+                cursor: pointer;
+              "
+              onclick="window.location.href = 'https://wa.me/919886153001'"
+            >
+              ENQUIRE BULK
+            </button>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://site.dgtechsoln.com/wp-content/uploads/2024/03/NANDI-CAR-ACCESSORIES-3.jpeg"
+            alt="Accessory 2"
+          />
+          <div class="card-body">
+            <div class="card-title">LED Lighting & Fog Lamp Kits</div>
+            <button
+              class="btn"
+              style="
+                width: 100%;
+                border: 1px solid var(--primary);
+                color: var(--primary);
+                background: none;
+                padding: 8px;
+                cursor: pointer;
+              "
+              onclick="window.location.href = 'https://wa.me/919886153001'"
+            >
+              ENQUIRE BULK
+            </button>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://site.dgtechsoln.com/wp-content/uploads/2024/03/NANDI-CAR-ACCESSORIES-5.jpeg"
+            alt="Accessory 3"
+          />
+          <div class="card-body">
+            <div class="card-title">High-End Speaker Components</div>
+            <button
+              class="btn"
+              style="
+                width: 100%;
+                border: 1px solid var(--primary);
+                color: var(--primary);
+                background: none;
+                padding: 8px;
+                cursor: pointer;
+              "
+              onclick="window.location.href = 'https://wa.me/919886153001'"
+            >
+              ENQUIRE BULK
+            </button>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://site.dgtechsoln.com/wp-content/uploads/2024/03/NANDI-CAR-ACCESSORIES-21.jpeg"
+            alt="Accessory 4"
+          />
+          <div class="card-body">
+            <div class="card-title">Car Upholstery & Accessories</div>
+            <button
+              class="btn"
+              style="
+                width: 100%;
+                border: 1px solid var(--primary);
+                color: var(--primary);
+                background: none;
+                padding: 8px;
+                cursor: pointer;
+              "
+              onclick="window.location.href = 'https://wa.me/919886153001'"
+            >
+              ENQUIRE BULK
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-grid">
+        <div>
+          <h3 style="color: var(--accent); margin-bottom: 15px">CAR N GLAZE</h3>
+          <p>Proprietor: <strong>RAMESHKUMAR</strong></p>
+          <p>
+            No 6, Ground Floor 1st cross,<br />JC Road, Journalist Colony,<br />Bengaluru
+            - 560002
+          </p>
+        </div>
+        <div>
+          <h3 style="margin-bottom: 15px">QUICK CONTACT</h3>
+          <a href="tel:+919886153001" class="contact-link">9886153001</a>
+          <a href="tel:08041325283" class="contact-link" style="font-size: 1rem"
+            >080-41325283</a
+          >
+        </div>
+        <div>
+          <h3 style="margin-bottom: 15px">FOLLOW US</h3>
+          <div class="social-row">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <p
+        style="
+          text-align: center;
+          margin-top: 30px;
+          font-size: 0.8rem;
+          opacity: 0.6;
+        "
+      >
+        &copy; 2026 CAR N GLAZE Wholesale Division. All rights reserved.
+      </p>
+    </footer>
+  </body>
+</html>
